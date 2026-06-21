@@ -1,0 +1,38 @@
+### Tester le GET (Lire les clients)
+GET https://localhost:7145/api/clients
+
+###
+
+### Tester le POST (Créer Aliko Dangote)
+POST https://localhost:7145/api/clients
+Content-Type: application/json
+
+{
+  "name": "Aliko Dangote",
+  "email": "dangote@group.com",
+  "phone": "+2348000000",
+  "address": "Lagos, Nigeria"
+}
+
+
+
+### ==========================================
+### TEST DU CONTRÔLEUR DES OFFRES DE STAGE
+### ==========================================
+
+### 1. Tester la lecture de toutes les offres (GET)
+GET https://localhost:7145/api/offers
+
+###
+
+### 2. Tester l'ajout d'une nouvelle offre (POST)
+POST https://localhost:7145/api/offers
+Content-Type: application/json
+
+{
+  "companyName": "CERGI SA Côte d'Ivoire",
+  "title": "Stagiaire Développeur Mobile Flutter",
+  "description": "Aide à la conception de nos applications bancaires mobiles.",
+  "location": "Abidjan, Côte d'Ivoire",
+  "durationMonths": 4
+}
